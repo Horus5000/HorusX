@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HorusX</title>
+    <!-- Tailwind CSS wird für ein minimalistisches und modernes Styling verwendet -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Import der "Inter" Schriftart und grundlegende Stile */
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        
+        /* Subtile Fade-In Animation für die Buttons */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .fade-in {
+            animation: fadeIn 0.8s ease-out forwards;
+            animation-delay: 0.5s; /* Verzögerung, um den Effekt zu betonen */
+            opacity: 0;
+        }
+    </style>
+</head>
+<body class="bg-zinc-950 text-gray-50 antialiased">
+
+    <!-- Haupt-Container mit Flexbox für das 1/3-2/3 Layout -->
+    <div class="flex flex-col md:flex-row h-screen">
+
+        <!-- Linke Seite (1/3) - Ein sehr helles Grau für einen weicheren, minimalistischeren Look -->
+        <div class="flex-none w-full md:w-1/3 bg-gray-50 text-zinc-950 flex flex-col items-center justify-center p-8">
+            <div class="text-center">
+                <!-- Haupt-Text "HorusX" mit feinerer Typografie -->
+                <h1 class="text-5xl font-extralight tracking-widest mb-16">HORUSX</h1>
+                
+                <!-- Container für die beiden Buttons, um sie unterhalb zu platzieren -->
+                <div class="flex flex-col space-y-4 fade-in">
+                    <!-- Button "Link zu X" -->
+                    <a href="https://link-nach-x.de" class="px-8 py-3 text-sm font-semibold tracking-wide border-2 border-zinc-950 rounded-lg hover:bg-zinc-950 hover:text-gray-50 transition-colors duration-300">
+                        Link zu X
+                    </a>
+                    <!-- Button "Hauptseite" -->
+                    <a href="/" class="px-8 py-3 text-sm font-semibold tracking-wide border-2 border-zinc-950 rounded-lg hover:bg-zinc-950 hover:text-gray-50 transition-colors duration-300">
+                        Hauptseite
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Rechte Seite (2/3) - Dunkler Bereich für den Video-Platzhalter -->
+        <div class="flex-grow w-full md:w-2/3 bg-zinc-950 flex items-center justify-center p-8">
+            <div class="relative w-full h-full max-w-5xl max-h-screen aspect-video bg-zinc-900 rounded-3xl flex items-center justify-center text-gray-500 text-2xl border-4 border-zinc-800">
+                <p>Video-Platzhalter</p>
+                <!-- Beispiel-Struktur für ein eingebettetes Video -->
+                <!-- <iframe class="absolute top-0 left-0 w-full h-full rounded-3xl" src="URL_IHRER_VIDEOQUELLE" frameborder="0" allowfullscreen></iframe> -->
+            </div>
+        </div>
+
+    </div>
+</body>
+</html>
